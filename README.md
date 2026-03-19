@@ -26,10 +26,7 @@ Adjust values visually and instantly get production-ready CSS code.
 
 ## 🖥️ Preview
 
-<p align="center">
-  <img src="https://via.placeholder.com/1000x500?text=Box+Shadow+Generator+Preview" width="100%" />
-</p>
-
+https://nafisatabassumnusrat.github.io/Box-Shadow-Generator/
 ---
 
 ## 🛠 Tech Stack
