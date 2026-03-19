@@ -1,7 +1,3 @@
-
-
-# 🌊 Box Shadow Generator — Interactive CSS Tool
-
 ![Wave](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=🌊%20Box%20Shadow%20Generator&fontSize=50)
 
 <p align="center">
