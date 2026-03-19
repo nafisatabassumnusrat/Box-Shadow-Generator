@@ -1,88 +1,87 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=🌊%20Box%20Shadow%20Generator&fontSize=50" /> </p>
 
-An interactive CSS Box Shadow Generator that allows users to visually customize and generate shadow effects in real-time. Perfect for developers and designers who want to quickly create beautiful UI shadows.
 
-🌐 Live Demo
+# 🌊 Box Shadow Generator — Interactive CSS Tool
 
-👉 (Add your Vercel/Netlify link here)
+![Wave](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=🌊%20Box%20Shadow%20Generator&fontSize=50)
 
-📸 Preview
+<p align="center">
+  <b>Design beautiful shadows visually and generate clean CSS instantly.</b>
+</p>
 
-✨ Features
+---
 
-🎛 Real-time shadow customization
+## 🚀 Overview
 
-🎚 Adjustable sliders for full control
+The **Box Shadow Generator** is an interactive web tool that helps you create and customize CSS box shadows in real-time.  
+Adjust values visually and instantly get production-ready CSS code.
 
-🎨 Color picker with opacity control
+---
 
-🔲 Inset shadow toggle
+## ✨ Features
 
-📋 One-click copy CSS code
+- 🎛 Real-time shadow preview  
+- 🎚 Adjustable sliders for full control  
+- 🎨 Color picker with opacity  
+- 🔲 Inset shadow toggle  
+- 📋 One-click copy CSS code  
+- ⚡ Fast and responsive UI  
 
-⚡ Instant preview of changes
+---
 
-🛠 Tech Stack
+## 🖥️ Preview
 
-🌐 HTML5
+<p align="center">
+  <img src="https://via.placeholder.com/1000x500?text=Box+Shadow+Generator+Preview" width="100%" />
+</p>
 
-🎨 CSS3
+---
 
-⚡ JavaScript
+## 🛠 Tech Stack
 
-⚙️ Controls Included
+- HTML5  
+- CSS3  
+- JavaScript  
 
-Horizontal Shadow (X-axis)
+---
 
-Vertical Shadow (Y-axis)
+## 📂 Project Structure
 
-Blur Radius
-
-Spread Radius
-
-Shadow Color
-
-Shadow Opacity
-
-Inset Toggle
-
-📂 Project Structure
-📁 Box-Shadow-Generator
+```
+📁 box-shadow-generator
  ├── index.html
  ├── style.css
  └── script.js
-🚀 How It Works
+```
 
-Adjust sliders to customize shadow
+---
 
-See live preview instantly
+## ⚙️ Usage
 
-Copy generated CSS code
+1. Adjust the sliders to customize the shadow  
+2. View changes instantly  
+3. Copy the generated CSS  
+4. Use it in your project  
 
-Use it in your projects
+---
 
-💡 Future Improvements
+## 💡 Future Improvements
 
-🌙 Dark / Light Mode toggle
+- Dark / Light mode  
+- Shadow presets  
+- Mobile optimization  
+- Export styles  
 
-📱 Mobile optimization
+---
 
-🎨 Preset shadow styles (Neumorphism, Glass, etc.)
+## 👩‍💻 Developer
 
-💾 Save & export designs
+**Nafisa Tabassum Nusrat (Nusu)**  
 
-👩‍💻 Developer
+🔗 GitHub: https://github.com/nafisatabassumnusrat  
+💼 LinkedIn: https://www.linkedin.com/in/nafisa-tabassum-nusrat-57134721a/  
 
-Nafisa Tabassum Nusrat (Nusu)
+---
 
-🔗 GitHub: https://github.com/nafisatabassumnusrat
+## ⭐ Support
 
-💼 LinkedIn: https://www.linkedin.com/in/nafisa-tabassum-nusrat-57134721a/
-
-⭐ Support
-
-If you like this project, give it a ⭐ and share it!
-
-📌 Note
-
-This project is built for learning and practical UI design purposes.
+Give a ⭐ if you like this project!
